@@ -3,12 +3,12 @@ Pothole Detection for MANY images using a ready-made YOLOv8 model.
 
 Folder layout:
     pothole_project/
-        pothole_detect_multi.py
+        pothole_detect.py
         yolov8s41ep.pt
         images/            <- put all your photos here (test1.jpg, test2.jpg ...)
         results/           <- created automatically (result_1.jpg, result_2.jpg ...)
 
-Run:  python pothole_detect_multi.py
+Run:  python pothole_detect.py
 """
 
 from pathlib import Path
