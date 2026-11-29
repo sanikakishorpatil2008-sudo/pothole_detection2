@@ -1,12 +1,12 @@
 """
-Pothole Detection for MANY images using a ready-made YOLOv8 model.
+
 
 Folder layout:
     pothole_project/
         pothole_detect.py
         yolov8s41ep.pt
-        images/            <- put all your photos here (test1.jpg, test2.jpg ...)
-        results/           <- created automatically (result_1.jpg, result_2.jpg ...)
+        images/            photos here (test1.jpg, test2.jpg ...)
+        results/           created automatically (result_1.jpg, result_2.jpg ...)
 
 Run:  python pothole_detect.py
 """
@@ -28,9 +28,7 @@ CONF = 0.25                      # minimum confidence (25%)
 LATITUDE = 18.649277
 LONGITUDE = 73.753949
 
-# ---------------------------------------------------------
-# 2. LOAD THE MODEL ONLY ONCE (no training, even for 100 images)
-# ---------------------------------------------------------
+
 model = YOLO(MODEL_PATH)
 geolocator = Nominatim(user_agent="pothole-reporter")
 
